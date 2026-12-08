@@ -37,7 +37,7 @@ const T = {
   },
 }
 
-let lang: Lang = (localStorage.getItem('arm-lang') as Lang) || 'ja'
+let lang: Lang = (localStorage.getItem('arm-lang') as Lang) || 'en'
 let unit: Unit = (localStorage.getItem('arm-unit') as Unit) || 'cm'
 const $ = <E extends HTMLElement>(id: string) => document.getElementById(id) as E
 
